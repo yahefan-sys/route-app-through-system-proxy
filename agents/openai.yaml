@@ -1,0 +1,4 @@
+interface:
+  display_name: "Route App Through System Proxy"
+  short_description: "Make TUN-only apps work through Clash system proxy."
+  default_prompt: "Diagnose an app that only works with TUN, then route it through the local system proxy using the app's own proxy settings or process-level proxy environment, keeping Clash rules minimal."
